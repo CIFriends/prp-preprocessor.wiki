@@ -2,6 +2,8 @@
 
 ***
 
+> [!TIP]
+> Example repository at TODO
 ## Step 1: Add PRP-Preprocessor to Your Workflow
 
 To use PRP-Preprocessor, you need to include it as a step in your GitHub Actions workflow file. This file is typically located in the `.github/workflows` directory of your repository and has a `.yml` or `.yaml` extension.
@@ -19,8 +21,9 @@ Here's an example of how to add PRP-Preprocessor to your workflow:
 ```
 </details>
 
+
 <details>
-     <summary>All Params/summary>
+     <summary>All Params</summary>
 
 ```yaml
   - name: Run PRP-Preprocessor
